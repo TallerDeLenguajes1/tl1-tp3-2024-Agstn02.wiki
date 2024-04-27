@@ -1,4 +1,4 @@
-# Welcome to the tl1-tp3-2024-Agstn02 wiki!
+# TP 3 - Memoria dinámica wiki!
 
 ## ¿Qué es una wiki?
 
@@ -6,6 +6,9 @@
 
 Esto se encuentra en la documentación de GitHub y nos explica que una Wiki es una sección dedicada a la documentación extensiva de nuestro código, cómo funciona, cómo fue diseñado, cómo debe usarse y cómo otros usuarios deberían interactuar con nuestro repositorio.
 Podemos crearla desde la pestaña wiki en la barra superior del repositorio.
+![Captura desde 2024-04-26 22-26-54](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Agstn02/assets/109111180/9418d262-d366-41ee-b352-2156f56504c3)
+
+--- 
 
 ## Memoria Estática vs Memoria Dinámica
 
