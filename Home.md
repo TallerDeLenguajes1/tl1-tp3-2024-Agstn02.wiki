@@ -8,6 +8,9 @@ Esto se encuentra en la documentación de GitHub y nos explica que una Wiki es u
 Podemos crearla desde la pestaña wiki en la barra superior del repositorio.
 ![Captura desde 2024-04-26 22-26-54](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Agstn02/assets/109111180/9418d262-d366-41ee-b352-2156f56504c3)
 
+[Repo: Ejemplos de buenas Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file)
+
+
 --- 
 
 ## Memoria Estática vs Memoria Dinámica
